@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.mhrahmankwoshik.muxmpv.MpvSourceTest" tests="11" skipped="0" failures="0" errors="0" timestamp="2026-12-17T11:49:19" hostname="rootminusone" time="0.13">
+  <properties/>
+  <testcase name="relativePathIsResolvedAgainstWorkingDirectory" classname="com.mhrahmankwoshik.muxmpv.MpvSourceTest" time="0.029"/>
+  <testcase name="unsafeCharactersArePercentEncoded" classname="com.mhrahmankwoshik.muxmpv.MpvSourceTest" time="0.001"/>
+  <testcase name="fileUrlIsDecodedThenReEncoded" classname="com.mhrahmankwoshik.muxmpv.MpvSourceTest" time="0.0"/>
+  <testcase name="ytdlEdlPicksTheVideoStream" classname="com.mhrahmankwoshik.muxmpv.MpvSourceTest" time="0.001"/>
+  <testcase name="ytdlDirectUrlComesFromStreamOpenFilename" classname="com.mhrahmankwoshik.muxmpv.MpvSourceTest" time="0.0"/>
+  <testcase name="networkStreamsPassThrough" classname="com.mhrahmankwoshik.muxmpv.MpvSourceTest" time="0.014"/>
+  <testcase name="unknownSchemesAreUnsupported" classname="com.mhrahmankwoshik.muxmpv.MpvSourceTest" time="0.001"/>
+  <testcase name="timeAndSpeedFormatting" classname="com.mhrahmankwoshik.muxmpv.MpvSourceTest" time="0.053"/>
+  <testcase name="dashFragmentsAreUnsupported" classname="com.mhrahmankwoshik.muxmpv.MpvSourceTest" time="0.001"/>
+  <testcase name="absolutePathGoesThroughTermuxProvider" classname="com.mhrahmankwoshik.muxmpv.MpvSourceTest" time="0.001"/>
+  <testcase name="edlWithoutMediaTypesUsesFirstStream" classname="com.mhrahmankwoshik.muxmpv.MpvSourceTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

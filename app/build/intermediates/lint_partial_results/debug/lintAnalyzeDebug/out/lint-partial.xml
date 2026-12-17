@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<incidents format="6" by="lint 8.7.3" type="partial_results">
+    <map id="PictureInPictureIssue">
+        <entry
+            name="autoEnterUsage"
+            boolean="true"/>
+        <entry
+            name="enterPipMode"
+            boolean="true"/>
+        <entry
+            name="pipParamsUsage"
+            boolean="true"/>
+    </map>
+    <map id="UnsafeImplicitIntentLaunch">
+            <map id="actionsRegisteredNonExported">
+                <entry
+                    name="com.mhrahmankwoshik.muxmpv.TERMUX_RESULT (used to send a broadcast)"
+                    boolean="true"/>
+            </map>
+            <map id="actionsSent">
+                    <map id="android.intent.action.VIEW (used to start an activity)">
+                        <location id="0"
+                            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/mhrahmankwoshik/muxmpv/Termux.java"
+                            line="173"
+                            column="51"
+                            startOffset="7665"
+                            endLine="173"
+                            endColumn="104"
+                            endOffset="7718"/>
+                    </map>
+                    <map id="android.settings.APPLICATION_DETAILS_SETTINGS (used to start an activity)">
+                        <location id="0"
+                            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/mhrahmankwoshik/muxmpv/Termux.java"
+                            line="183"
+                            column="25"
+                            startOffset="8037"
+                            endLine="184"
+                            endColumn="74"
+                            endOffset="8167"/>
+                    </map>
+            </map>
+    </map>
+    <map id="UnsafeIntentLaunch">
+            <map id="unprotected">
+                <entry
+                    name="com.mhrahmankwoshik.muxmpv.MainActivity"
+                    boolean="true"/>
+                <entry
+                    name="com.mhrahmankwoshik.muxmpv.PlayerActivity"
+                    boolean="true"/>
+            </map>
+    </map>
+    <map id="UnusedResources">
+        <entry
+            name="model"
+            string="attr[actionBarSize(R),selectableItemBackgroundBorderless(R),selectableItemBackground(R)],color[customSurfaceElevated(U),customSurfaceDarker(U),controlBackground(U),primaryOrange(U),customCard(U),scrimStrong(U),white(U),scrim(U),ic_launcher_background(U),textSecondary(U),textPrimary(U),status_unknown(U),primaryOrangeLight(U),black(U),status_amber(U),seekTrack(U),status_green(U),primaryOrangeDark(U),orangeAccent(U),customDarkBackground(U),status_red(U)],drawable[bg_circle_icon(U),bg_command(U),bg_control_circle(U),bg_pill(U),bg_play_button(U),bg_rounded_card(U),bg_rounded_card_active(U),bg_scrim_bottom(U),bg_scrim_top(U),bg_status_dot(U),bg_subtitle(U),ic_arrow_back(U),ic_check(U),ic_content_copy(U),ic_fast_forward(U),ic_fast_rewind(U),ic_launcher_background(U),ic_movie(U),ic_pause(U),ic_pip(U),ic_play_arrow(U),ic_refresh(U),ic_skip_next(U),ic_skip_previous(U),ic_stop(U),ic_terminal(U)],id[root(U),btnRecheck(U),btnOpenTermux(U),vReadyDot(U),tvReady(U),stepList(U),tvDelay(U),sliderDelay(U),switchPip(U),switchSubs(U),commandList(U),playerView(U),tvSubtitle(U),pbLoading(U),controls(U),topBar(D),btnBack(U),tvTitle(U),vMpvDot(U),tvSubtitleLine(U),btnSpeed(U),btnPip(U),btnPrev(U),btnRewind(U),btnPlayPause(U),btnForward(U),btnNext(U),bottomBar(D),tvPosition(U),seekBar(U),tvDuration(U),btnQuit(U),statusCard(U),pbStatus(U),tvStatusTitle(U),tvStatusDetail(U),btnStatusClose(U),label(U),command(U),copy(U),dot(U),title(U),subtitle(U),action(U),done(U)],layout[activity_main(U),activity_player(U),item_command(U),item_setup_step(U)],mipmap[ic_launcher(U),ic_launcher_round(U),ic_launcher_foreground(U)],string[app_name(U),player_label(U),action_recheck(U),action_open_termux(U),hero_title(U),hero_body(U),step_checking(U),section_setup(U),section_settings(U),setting_delay(U),setting_delay_hint(U),setting_pip(U),setting_pip_hint(U),setting_subs(U),setting_subs_hint(U),section_manual(U),section_how(U),how_body(U),cd_back(U),mpv_termux(U),cd_pip(U),cd_previous(U),cd_rewind(U),cd_play_pause(U),cd_forward(U),cd_next(U),cd_quit(U),player_waiting(U),action_close(U),copy_command(U),step_termux(U),step_termux_ok(U),step_termux_missing(U),step_permission(U),step_permission_ok(U),step_permission_missing(U),step_external(U),step_external_ok(U),step_external_missing(U),step_external_unknown(U),step_packages(U),step_packages_ok(U),step_packages_missing(U),step_hook(U),step_hook_ok(U),step_hook_old(U),step_hook_missing(U),step_unknown(U),action_install(U),action_update(U),action_grant(U),action_fix(U),action_get(U),setting_delay_value(U),manual_external(U),manual_packages(U),manual_hook(U),copied(U),msg_termux_failed(U),msg_sent_to_termux(U),msg_hook_installed(U),player_no_connection(U),player_no_connection_detail(U),player_unsupported(U),player_error(U),player_error_permission(U),player_detached(U),mpv_playlist(U),speed_value(U)],style[Theme_MuxMpv(U),Theme_MuxMpv_Player(U),Card(U),SectionTitle(U),PlayerIconButton(U),Widget_Material3_Button_TonalButton(R),Theme_Material3_Dark_NoActionBar(R),CustomMaterialAlertDialogTheme(U),Theme(R),ThemeOverlay_Material3_MaterialAlertDialog(R)];18^3,19^4,1a^5,1b^3,1c^6,1d^7,1e^3^6,1f^8,20^8,21^9,22^a,23^9,25^9,28^b,31^9,5f^0^66^6^1^68^2d^c^69^31^1e^ad^18^29^6a^d^6b^1b^21^e^6c^6d^ae^6e^6f^f^70^3^71^72^73^74^75^76^77,60^10^22^9^6^20^78^23^af^d^21^11^79^c^1b^2^f^7a^2b^1a^7b^2f^7c^27^1c^7d^2a^7e^26^7f^2e^1f^12^80^30^1d^81^82,61^d^19^f^83^25^c^af,62^21^e^d^c^6^9^b0^24^13,63^28^65,64^28^65,ab^b1^6^9^14^15^16^7^d^3^c^b2,ac^ab^b3^10,ad^1d,ae^f,af^1^9,b2^b4^7^d;;;"/>
+    </map>
+
+</incidents>

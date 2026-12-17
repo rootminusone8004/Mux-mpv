@@ -1,0 +1,133 @@
+/home/rootminusone/AndroidStudioProjects/Mux-mpv/app/build.gradle:50: Warning: Not targeting the latest versions of Android; compatibility modes apply. Consider testing and updating this version. Consult the android.os.Build.VERSION_CODES javadoc for details. [OldTargetApi]
+        targetSdk 35
+        ~~~~~~~~~~~~
+
+   Explanation for issues of type "OldTargetApi":
+   When your application runs on a version of Android that is more recent than
+   your targetSdkVersion specifies that it has been tested with, various
+   compatibility modes kick in. This ensures that your application continues
+   to work, but it may look out of place. For example, if the targetSdkVersion
+   is less than 14, your app may get an option button in the UI.
+
+   To fix this issue, set the targetSdkVersion to the highest available value.
+   Then test your app to make sure everything works correctly. You may want to
+   consult the compatibility notes to see what changes apply to each version
+   you are adding support for:
+   https://developer.android.com/reference/android/os/Build.VERSION_CODES.html
+   as well as follow this guide:
+   https://developer.android.com/distribute/best-practices/develop/target-sdk.
+   html
+
+   https://developer.android.com/distribute/best-practices/develop/target-sdk.html
+
+/home/rootminusone/AndroidStudioProjects/Mux-mpv/app/src/main/AndroidManifest.xml:14: Warning: An activity in this app supports picture-in-picture and the targetSdkVersion is 31 or above; it is therefore strongly recommended to call both setAutoEnterEnabled(true) and setSourceRectHint(...) [PictureInPictureIssue]
+    <application
+     ~~~~~~~~~~~
+
+   Explanation for issues of type "PictureInPictureIssue":
+   Starting in Android 12, the recommended approach for enabling
+   picture-in-picture (PiP) has changed. If your app does not use the new
+   approach, your app's transition animations will be of poor quality compared
+   to other apps. The new approach requires calling setAutoEnterEnabled(true)
+   and setSourceRectHint(...).
+
+   https://developer.android.com/develop/ui/views/picture-in-picture#smoother-transition
+
+/home/rootminusone/AndroidStudioProjects/Mux-mpv/gradle/libs.versions.toml:2: Warning: A newer version of com.android.application than 8.7.3 is available: 9.5.3 [AndroidGradlePluginVersion]
+agp = "8.7.3"
+      ~~~~~~~
+/home/rootminusone/AndroidStudioProjects/Mux-mpv/gradle/libs.versions.toml:2: Warning: A newer version of com.android.application than 8.7.3 is available: 9.5.3 [AndroidGradlePluginVersion]
+agp = "8.7.3"
+      ~~~~~~~
+/home/rootminusone/AndroidStudioProjects/Mux-mpv/gradle/libs.versions.toml:2: Warning: A newer version of com.android.application than 8.7.3 is available: 9.5.3 [AndroidGradlePluginVersion]
+agp = "8.7.3"
+      ~~~~~~~
+
+   Explanation for issues of type "AndroidGradlePluginVersion":
+   This detector looks for usage of the Android Gradle Plugin where the
+   version you are using is not the current stable release. Using older
+   versions is fine, and there are cases where you deliberately want to stick
+   with an older version. However, you may simply not be aware that a more
+   recent version is available, and that is what this lint check helps find.
+
+/home/rootminusone/AndroidStudioProjects/Mux-mpv/gradle/libs.versions.toml:3: Warning: A newer version of androidx.appcompat:appcompat than 1.7.0 is available: 1.8.0 [GradleDependency]
+appcompat = "1.7.0"
+            ~~~~~~~
+/home/rootminusone/AndroidStudioProjects/Mux-mpv/gradle/libs.versions.toml:3: Warning: A newer version of androidx.appcompat:appcompat than 1.7.0 is available: 1.8.0 [GradleDependency]
+appcompat = "1.7.0"
+            ~~~~~~~
+/home/rootminusone/AndroidStudioProjects/Mux-mpv/gradle/libs.versions.toml:3: Warning: A newer version of androidx.appcompat:appcompat than 1.7.0 is available: 1.8.0 [GradleDependency]
+appcompat = "1.7.0"
+            ~~~~~~~
+/home/rootminusone/AndroidStudioProjects/Mux-mpv/gradle/libs.versions.toml:4: Warning: A newer version of com.google.android.material:material than 1.12.0 is available: 1.14.0 [GradleDependency]
+material = "1.12.0"
+           ~~~~~~~~
+/home/rootminusone/AndroidStudioProjects/Mux-mpv/gradle/libs.versions.toml:4: Warning: A newer version of com.google.android.material:material than 1.12.0 is available: 1.14.0 [GradleDependency]
+material = "1.12.0"
+           ~~~~~~~~
+/home/rootminusone/AndroidStudioProjects/Mux-mpv/gradle/libs.versions.toml:4: Warning: A newer version of com.google.android.material:material than 1.12.0 is available: 1.14.0 [GradleDependency]
+material = "1.12.0"
+           ~~~~~~~~
+/home/rootminusone/AndroidStudioProjects/Mux-mpv/gradle/libs.versions.toml:5: Warning: A newer version of androidx.constraintlayout:constraintlayout than 2.2.0 is available: 2.2.2 [GradleDependency]
+constraintlayout = "2.2.0"
+                   ~~~~~~~
+/home/rootminusone/AndroidStudioProjects/Mux-mpv/gradle/libs.versions.toml:5: Warning: A newer version of androidx.constraintlayout:constraintlayout than 2.2.0 is available: 2.2.2 [GradleDependency]
+constraintlayout = "2.2.0"
+                   ~~~~~~~
+/home/rootminusone/AndroidStudioProjects/Mux-mpv/gradle/libs.versions.toml:5: Warning: A newer version of androidx.constraintlayout:constraintlayout than 2.2.0 is available: 2.2.2 [GradleDependency]
+constraintlayout = "2.2.0"
+                   ~~~~~~~
+/home/rootminusone/AndroidStudioProjects/Mux-mpv/gradle/libs.versions.toml:6: Warning: A newer version of androidx.media3:media3-exoplayer than 1.5.1 is available: 1.11.1 [GradleDependency]
+media3 = "1.5.1"
+         ~~~~~~~
+/home/rootminusone/AndroidStudioProjects/Mux-mpv/gradle/libs.versions.toml:6: Warning: A newer version of androidx.media3:media3-exoplayer than 1.5.1 is available: 1.11.1 [GradleDependency]
+media3 = "1.5.1"
+         ~~~~~~~
+/home/rootminusone/AndroidStudioProjects/Mux-mpv/gradle/libs.versions.toml:6: Warning: A newer version of androidx.media3:media3-exoplayer than 1.5.1 is available: 1.11.1 [GradleDependency]
+media3 = "1.5.1"
+         ~~~~~~~
+/home/rootminusone/AndroidStudioProjects/Mux-mpv/gradle/libs.versions.toml:6: Warning: A newer version of androidx.media3:media3-ui than 1.5.1 is available: 1.11.1 [GradleDependency]
+media3 = "1.5.1"
+         ~~~~~~~
+/home/rootminusone/AndroidStudioProjects/Mux-mpv/gradle/libs.versions.toml:6: Warning: A newer version of androidx.media3:media3-ui than 1.5.1 is available: 1.11.1 [GradleDependency]
+media3 = "1.5.1"
+         ~~~~~~~
+/home/rootminusone/AndroidStudioProjects/Mux-mpv/gradle/libs.versions.toml:6: Warning: A newer version of androidx.media3:media3-ui than 1.5.1 is available: 1.11.1 [GradleDependency]
+media3 = "1.5.1"
+         ~~~~~~~
+
+   Explanation for issues of type "GradleDependency":
+   This detector looks for usages of libraries where the version you are using
+   is not the current stable release. Using older versions is fine, and there
+   are cases where you deliberately want to stick with an older version.
+   However, you may simply not be aware that a more recent version is
+   available, and that is what this lint check helps find.
+
+/home/rootminusone/AndroidStudioProjects/Mux-mpv/app/src/main/res/mipmap-hdpi/ic_launcher.png: Warning: Launcher icons should not fill every pixel of their square region; see the design guide for details [IconLauncherShape]
+/home/rootminusone/AndroidStudioProjects/Mux-mpv/app/src/main/res/mipmap-mdpi/ic_launcher.png: Warning: Launcher icons should not fill every pixel of their square region; see the design guide for details [IconLauncherShape]
+/home/rootminusone/AndroidStudioProjects/Mux-mpv/app/src/main/res/mipmap-xhdpi/ic_launcher.png: Warning: Launcher icons should not fill every pixel of their square region; see the design guide for details [IconLauncherShape]
+/home/rootminusone/AndroidStudioProjects/Mux-mpv/app/src/main/res/mipmap-xxhdpi/ic_launcher.png: Warning: Launcher icons should not fill every pixel of their square region; see the design guide for details [IconLauncherShape]
+/home/rootminusone/AndroidStudioProjects/Mux-mpv/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png: Warning: Launcher icons should not fill every pixel of their square region; see the design guide for details [IconLauncherShape]
+
+   Explanation for issues of type "IconLauncherShape":
+   According to the Android Design Guide
+   (https://d.android.com/r/studio-ui/designer/material/iconography) your
+   launcher icons should "use a distinct silhouette", a "three-dimensional,
+   front view, with a slight perspective as if viewed from above, so that
+   users perceive some depth."
+
+   The unique silhouette implies that your launcher icon should not be a
+   filled square.
+
+/home/rootminusone/AndroidStudioProjects/Mux-mpv/app/src/main/java/com/mhrahmankwoshik/muxmpv/PlayerActivity.java:791: Warning: Custom view `FrameLayout` has setOnTouchListener called on it but does not override performClick [ClickableViewAccessibility]
+        b.controls.setOnTouchListener(touch);
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "ClickableViewAccessibility":
+   If a View that overrides onTouchEvent or uses an OnTouchListener does not
+   also implement performClick and call it when clicks are detected, the View
+   may not handle accessibility actions properly. Logic handling the click
+   actions should ideally be placed in View#performClick as some accessibility
+   services invoke performClick when a click action should occur.
+
+0 errors, 26 warnings

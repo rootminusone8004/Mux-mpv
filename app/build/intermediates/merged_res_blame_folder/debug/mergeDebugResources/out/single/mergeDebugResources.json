@@ -1,0 +1,190 @@
+[
+    {
+        "merged": "com.mhrahmankwoshik.muxmpv.app-debug-35:/drawable_ic_skip_next.xml.flat",
+        "source": "com.mhrahmankwoshik.muxmpv.app-main-37:/drawable/ic_skip_next.xml"
+    },
+    {
+        "merged": "com.mhrahmankwoshik.muxmpv.app-debug-35:/mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "com.mhrahmankwoshik.muxmpv.app-main-37:/mipmap-xxxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.mhrahmankwoshik.muxmpv.app-debug-35:/drawable_ic_pause.xml.flat",
+        "source": "com.mhrahmankwoshik.muxmpv.app-main-37:/drawable/ic_pause.xml"
+    },
+    {
+        "merged": "com.mhrahmankwoshik.muxmpv.app-debug-35:/drawable_bg_scrim_bottom.xml.flat",
+        "source": "com.mhrahmankwoshik.muxmpv.app-main-37:/drawable/bg_scrim_bottom.xml"
+    },
+    {
+        "merged": "com.mhrahmankwoshik.muxmpv.app-debug-35:/drawable_ic_play_arrow.xml.flat",
+        "source": "com.mhrahmankwoshik.muxmpv.app-main-37:/drawable/ic_play_arrow.xml"
+    },
+    {
+        "merged": "com.mhrahmankwoshik.muxmpv.app-debug-35:/layout_activity_main.xml.flat",
+        "source": "com.mhrahmankwoshik.muxmpv.app-main-37:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.mhrahmankwoshik.muxmpv.app-debug-35:/mipmap-xhdpi_ic_launcher_foreground.png.flat",
+        "source": "com.mhrahmankwoshik.muxmpv.app-main-37:/mipmap-xhdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "com.mhrahmankwoshik.muxmpv.app-debug-35:/drawable_ic_terminal.xml.flat",
+        "source": "com.mhrahmankwoshik.muxmpv.app-main-37:/drawable/ic_terminal.xml"
+    },
+    {
+        "merged": "com.mhrahmankwoshik.muxmpv.app-debug-35:/drawable_ic_pip.xml.flat",
+        "source": "com.mhrahmankwoshik.muxmpv.app-main-37:/drawable/ic_pip.xml"
+    },
+    {
+        "merged": "com.mhrahmankwoshik.muxmpv.app-debug-35:/mipmap-xxhdpi_ic_launcher_round.png.flat",
+        "source": "com.mhrahmankwoshik.muxmpv.app-main-37:/mipmap-xxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.mhrahmankwoshik.muxmpv.app-debug-35:/drawable_bg_play_button.xml.flat",
+        "source": "com.mhrahmankwoshik.muxmpv.app-main-37:/drawable/bg_play_button.xml"
+    },
+    {
+        "merged": "com.mhrahmankwoshik.muxmpv.app-debug-35:/mipmap-hdpi_ic_launcher.png.flat",
+        "source": "com.mhrahmankwoshik.muxmpv.app-main-37:/mipmap-hdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.mhrahmankwoshik.muxmpv.app-debug-35:/drawable_bg_scrim_top.xml.flat",
+        "source": "com.mhrahmankwoshik.muxmpv.app-main-37:/drawable/bg_scrim_top.xml"
+    },
+    {
+        "merged": "com.mhrahmankwoshik.muxmpv.app-debug-35:/mipmap-xxhdpi_ic_launcher_foreground.png.flat",
+        "source": "com.mhrahmankwoshik.muxmpv.app-main-37:/mipmap-xxhdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "com.mhrahmankwoshik.muxmpv.app-debug-35:/drawable_bg_rounded_card_active.xml.flat",
+        "source": "com.mhrahmankwoshik.muxmpv.app-main-37:/drawable/bg_rounded_card_active.xml"
+    },
+    {
+        "merged": "com.mhrahmankwoshik.muxmpv.app-debug-35:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.mhrahmankwoshik.muxmpv.app-main-37:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.mhrahmankwoshik.muxmpv.app-debug-35:/mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "com.mhrahmankwoshik.muxmpv.app-main-37:/mipmap-xhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.mhrahmankwoshik.muxmpv.app-debug-35:/layout_activity_player.xml.flat",
+        "source": "com.mhrahmankwoshik.muxmpv.app-main-37:/layout/activity_player.xml"
+    },
+    {
+        "merged": "com.mhrahmankwoshik.muxmpv.app-debug-35:/drawable_ic_check.xml.flat",
+        "source": "com.mhrahmankwoshik.muxmpv.app-main-37:/drawable/ic_check.xml"
+    },
+    {
+        "merged": "com.mhrahmankwoshik.muxmpv.app-debug-35:/drawable_ic_fast_rewind.xml.flat",
+        "source": "com.mhrahmankwoshik.muxmpv.app-main-37:/drawable/ic_fast_rewind.xml"
+    },
+    {
+        "merged": "com.mhrahmankwoshik.muxmpv.app-debug-35:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.mhrahmankwoshik.muxmpv.app-main-37:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.mhrahmankwoshik.muxmpv.app-debug-35:/mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "com.mhrahmankwoshik.muxmpv.app-main-37:/mipmap-xxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.mhrahmankwoshik.muxmpv.app-debug-35:/mipmap-xhdpi_ic_launcher_round.png.flat",
+        "source": "com.mhrahmankwoshik.muxmpv.app-main-37:/mipmap-xhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.mhrahmankwoshik.muxmpv.app-debug-35:/drawable_bg_subtitle.xml.flat",
+        "source": "com.mhrahmankwoshik.muxmpv.app-main-37:/drawable/bg_subtitle.xml"
+    },
+    {
+        "merged": "com.mhrahmankwoshik.muxmpv.app-debug-35:/drawable_ic_fast_forward.xml.flat",
+        "source": "com.mhrahmankwoshik.muxmpv.app-main-37:/drawable/ic_fast_forward.xml"
+    },
+    {
+        "merged": "com.mhrahmankwoshik.muxmpv.app-debug-35:/mipmap-xxxhdpi_ic_launcher_round.png.flat",
+        "source": "com.mhrahmankwoshik.muxmpv.app-main-37:/mipmap-xxxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.mhrahmankwoshik.muxmpv.app-debug-35:/drawable_ic_skip_previous.xml.flat",
+        "source": "com.mhrahmankwoshik.muxmpv.app-main-37:/drawable/ic_skip_previous.xml"
+    },
+    {
+        "merged": "com.mhrahmankwoshik.muxmpv.app-debug-35:/drawable_bg_control_circle.xml.flat",
+        "source": "com.mhrahmankwoshik.muxmpv.app-main-37:/drawable/bg_control_circle.xml"
+    },
+    {
+        "merged": "com.mhrahmankwoshik.muxmpv.app-debug-35:/drawable_bg_status_dot.xml.flat",
+        "source": "com.mhrahmankwoshik.muxmpv.app-main-37:/drawable/bg_status_dot.xml"
+    },
+    {
+        "merged": "com.mhrahmankwoshik.muxmpv.app-debug-35:/drawable_bg_rounded_card.xml.flat",
+        "source": "com.mhrahmankwoshik.muxmpv.app-main-37:/drawable/bg_rounded_card.xml"
+    },
+    {
+        "merged": "com.mhrahmankwoshik.muxmpv.app-debug-35:/drawable_bg_pill.xml.flat",
+        "source": "com.mhrahmankwoshik.muxmpv.app-main-37:/drawable/bg_pill.xml"
+    },
+    {
+        "merged": "com.mhrahmankwoshik.muxmpv.app-debug-35:/mipmap-xxxhdpi_ic_launcher_foreground.png.flat",
+        "source": "com.mhrahmankwoshik.muxmpv.app-main-37:/mipmap-xxxhdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "com.mhrahmankwoshik.muxmpv.app-debug-35:/drawable_bg_command.xml.flat",
+        "source": "com.mhrahmankwoshik.muxmpv.app-main-37:/drawable/bg_command.xml"
+    },
+    {
+        "merged": "com.mhrahmankwoshik.muxmpv.app-debug-35:/drawable_ic_movie.xml.flat",
+        "source": "com.mhrahmankwoshik.muxmpv.app-main-37:/drawable/ic_movie.xml"
+    },
+    {
+        "merged": "com.mhrahmankwoshik.muxmpv.app-debug-35:/drawable_ic_arrow_back.xml.flat",
+        "source": "com.mhrahmankwoshik.muxmpv.app-main-37:/drawable/ic_arrow_back.xml"
+    },
+    {
+        "merged": "com.mhrahmankwoshik.muxmpv.app-debug-35:/layout_item_setup_step.xml.flat",
+        "source": "com.mhrahmankwoshik.muxmpv.app-main-37:/layout/item_setup_step.xml"
+    },
+    {
+        "merged": "com.mhrahmankwoshik.muxmpv.app-debug-35:/mipmap-mdpi_ic_launcher_round.png.flat",
+        "source": "com.mhrahmankwoshik.muxmpv.app-main-37:/mipmap-mdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.mhrahmankwoshik.muxmpv.app-debug-35:/mipmap-hdpi_ic_launcher_foreground.png.flat",
+        "source": "com.mhrahmankwoshik.muxmpv.app-main-37:/mipmap-hdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "com.mhrahmankwoshik.muxmpv.app-debug-35:/mipmap-hdpi_ic_launcher_round.png.flat",
+        "source": "com.mhrahmankwoshik.muxmpv.app-main-37:/mipmap-hdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.mhrahmankwoshik.muxmpv.app-debug-35:/mipmap-mdpi_ic_launcher_foreground.png.flat",
+        "source": "com.mhrahmankwoshik.muxmpv.app-main-37:/mipmap-mdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "com.mhrahmankwoshik.muxmpv.app-debug-35:/drawable_bg_circle_icon.xml.flat",
+        "source": "com.mhrahmankwoshik.muxmpv.app-main-37:/drawable/bg_circle_icon.xml"
+    },
+    {
+        "merged": "com.mhrahmankwoshik.muxmpv.app-debug-35:/drawable_ic_content_copy.xml.flat",
+        "source": "com.mhrahmankwoshik.muxmpv.app-main-37:/drawable/ic_content_copy.xml"
+    },
+    {
+        "merged": "com.mhrahmankwoshik.muxmpv.app-debug-35:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.mhrahmankwoshik.muxmpv.app-main-37:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.mhrahmankwoshik.muxmpv.app-debug-35:/mipmap-mdpi_ic_launcher.png.flat",
+        "source": "com.mhrahmankwoshik.muxmpv.app-main-37:/mipmap-mdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.mhrahmankwoshik.muxmpv.app-debug-35:/drawable_ic_refresh.xml.flat",
+        "source": "com.mhrahmankwoshik.muxmpv.app-main-37:/drawable/ic_refresh.xml"
+    },
+    {
+        "merged": "com.mhrahmankwoshik.muxmpv.app-debug-35:/drawable_ic_stop.xml.flat",
+        "source": "com.mhrahmankwoshik.muxmpv.app-main-37:/drawable/ic_stop.xml"
+    },
+    {
+        "merged": "com.mhrahmankwoshik.muxmpv.app-debug-35:/layout_item_command.xml.flat",
+        "source": "com.mhrahmankwoshik.muxmpv.app-main-37:/layout/item_command.xml"
+    }
+]

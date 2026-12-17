@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<incidents format="6" by="lint 8.7.3" type="incidents">
+
+    <incident
+        id="AndroidGradlePluginVersion"
+        severity="warning"
+        message="A newer version of com.android.application than 8.7.3 is available: 9.5.3">
+        <fix-replace
+            description="Change to 9.5.3"
+            family="Update versions"
+            oldString="8.7.3"
+            replacement="9.5.3"
+            priority="0"/>
+        <location
+            file="$HOME/AndroidStudioProjects/Mux-mpv/gradle/libs.versions.toml"
+            line="2"
+            column="7"
+            startOffset="17"
+            endLine="2"
+            endColumn="14"
+            endOffset="24"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.appcompat:appcompat than 1.7.0 is available: 1.8.0">
+        <fix-replace
+            description="Change to 1.8.0"
+            family="Update versions"
+            oldString="1.7.0"
+            replacement="1.8.0"
+            priority="0"/>
+        <location
+            file="$HOME/AndroidStudioProjects/Mux-mpv/gradle/libs.versions.toml"
+            line="3"
+            column="13"
+            startOffset="37"
+            endLine="3"
+            endColumn="20"
+            endOffset="44"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of com.google.android.material:material than 1.12.0 is available: 1.14.0">
+        <fix-replace
+            description="Change to 1.14.0"
+            family="Update versions"
+            oldString="1.12.0"
+            replacement="1.14.0"
+            priority="0"/>
+        <location
+            file="$HOME/AndroidStudioProjects/Mux-mpv/gradle/libs.versions.toml"
+            line="4"
+            column="12"
+            startOffset="56"
+            endLine="4"
+            endColumn="20"
+            endOffset="64"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.constraintlayout:constraintlayout than 2.2.0 is available: 2.2.2">
+        <fix-replace
+            description="Change to 2.2.2"
+            family="Update versions"
+            oldString="2.2.0"
+            replacement="2.2.2"
+            priority="0"/>
+        <location
+            file="$HOME/AndroidStudioProjects/Mux-mpv/gradle/libs.versions.toml"
+            line="5"
+            column="20"
+            startOffset="84"
+            endLine="5"
+            endColumn="27"
+            endOffset="91"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.media3:media3-exoplayer than 1.5.1 is available: 1.11.1">
+        <fix-replace
+            description="Change to 1.11.1"
+            family="Update versions"
+            oldString="1.5.1"
+            replacement="1.11.1"
+            priority="0"/>
+        <location
+            file="$HOME/AndroidStudioProjects/Mux-mpv/gradle/libs.versions.toml"
+            line="6"
+            column="10"
+            startOffset="101"
+            endLine="6"
+            endColumn="17"
+            endOffset="108"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.media3:media3-ui than 1.5.1 is available: 1.11.1">
+        <fix-replace
+            description="Change to 1.11.1"
+            family="Update versions"
+            oldString="1.5.1"
+            replacement="1.11.1"
+            priority="0"/>
+        <location
+            file="$HOME/AndroidStudioProjects/Mux-mpv/gradle/libs.versions.toml"
+            line="6"
+            column="10"
+            startOffset="101"
+            endLine="6"
+            endColumn="17"
+            endOffset="108"/>
+    </incident>
+
+</incidents>

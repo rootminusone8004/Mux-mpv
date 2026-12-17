@@ -1,0 +1,4 @@
+#Thu Dec 17 17:51:48 BDT 2026
+base.0=/home/rootminusone/AndroidStudioProjects/Mux-mpv/app/build/intermediates/dex/release/minifyReleaseWithR8/classes.dex
+path.0=classes.dex
+renamed.0=classes.dex

@@ -1,0 +1,18 @@
+[
+    {
+        "merged": "com.mhrahmankwoshik.muxmpv.app-mergeDebugResources-34:/layout/item_setup_step.xml",
+        "source": "com.mhrahmankwoshik.muxmpv.app-main-37:/layout/item_setup_step.xml"
+    },
+    {
+        "merged": "com.mhrahmankwoshik.muxmpv.app-mergeDebugResources-34:/layout/item_command.xml",
+        "source": "com.mhrahmankwoshik.muxmpv.app-main-37:/layout/item_command.xml"
+    },
+    {
+        "merged": "com.mhrahmankwoshik.muxmpv.app-mergeDebugResources-34:/layout/activity_player.xml",
+        "source": "com.mhrahmankwoshik.muxmpv.app-main-37:/layout/activity_player.xml"
+    },
+    {
+        "merged": "com.mhrahmankwoshik.muxmpv.app-mergeDebugResources-34:/layout/activity_main.xml",
+        "source": "com.mhrahmankwoshik.muxmpv.app-main-37:/layout/activity_main.xml"
+    }
+]

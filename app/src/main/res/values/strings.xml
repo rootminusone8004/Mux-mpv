@@ -1,0 +1,81 @@
+<resources>
+    <string name="app_name">Mux-mpv</string>
+    <string name="player_label">Mux-mpv player</string>
+
+    <!-- Setup screen -->
+    <string name="hero_title">Video for Termux mpv</string>
+    <string name="hero_body">Run <tt>mpv video.mp4</tt> in Termux and the picture opens here. mpv keeps the sound and the clock; this app only appears when mpv plays something with video.</string>
+    <string name="section_setup">Setup</string>
+    <string name="section_settings">Playback</string>
+    <string name="section_manual">Manual setup</string>
+    <string name="section_how">How it works</string>
+    <string name="action_open_termux">Open Termux</string>
+    <string name="action_recheck">Check again</string>
+
+    <string name="step_termux">Termux</string>
+    <string name="step_termux_ok">Installed</string>
+    <string name="step_termux_missing">Not installed. Get it from F-Droid.</string>
+    <string name="step_permission">Run commands in Termux</string>
+    <string name="step_permission_ok">Granted</string>
+    <string name="step_permission_missing">Needed to install the hook and read videos from Termux.</string>
+    <string name="step_external">allow-external-apps</string>
+    <string name="step_external_ok">Termux accepts commands from Mux-mpv</string>
+    <string name="step_external_missing">Termux refused the command. Set allow-external-apps = true.</string>
+    <string name="step_external_unknown">Checked once the permission is granted.</string>
+    <string name="step_packages">mpv and socat</string>
+    <string name="step_packages_ok">Both installed</string>
+    <string name="step_packages_missing">Missing: %1$s</string>
+    <string name="step_hook">mpv hook script</string>
+    <string name="step_hook_ok">Installed in ~/.config/mpv/scripts</string>
+    <string name="step_hook_old">An older version is installed</string>
+    <string name="step_hook_missing">Not installed</string>
+    <string name="step_unknown">Not checked yet</string>
+    <string name="step_checking">Checking…</string>
+
+    <string name="action_install">Install</string>
+    <string name="action_update">Update</string>
+    <string name="action_grant">Grant</string>
+    <string name="action_fix">Fix</string>
+    <string name="action_get">Get</string>
+
+    <string name="setting_delay">Video delay</string>
+    <string name="setting_delay_hint">Shift the picture against mpv\'s sound if they drift apart.</string>
+    <string name="setting_delay_value">%1$d ms</string>
+    <string name="setting_pip">Picture-in-picture</string>
+    <string name="setting_pip_hint">Keep the video floating when you go back to Termux.</string>
+    <string name="setting_subs">Subtitles from mpv</string>
+    <string name="setting_subs_hint">Show the subtitle text mpv is decoding.</string>
+
+    <string name="manual_external">1. Let Termux accept commands from apps</string>
+    <string name="manual_packages">2. Install mpv and socat</string>
+    <string name="manual_hook">3. Install the hook (copies a shell command)</string>
+    <string name="copy_command">Copy command</string>
+    <string name="copied">%1$s copied</string>
+
+    <string name="how_body">The hook (~/.config/mpv/scripts/mux-mpv.lua) runs inside mpv. When a file with a video track loads, it opens mpv\'s IPC socket, links it to this app on 127.0.0.1 with socat and starts the player. The player reads the file through Termux, follows mpv\'s position, pause and speed, and sends your taps back to mpv. Closing the player pauses mpv, and resuming mpv in Termux brings the player back at that point; quitting mpv closes the player.\n\nIf Termux is in the background when mpv starts, Android only lets it open the player when Termux may display over other apps. On Xiaomi (MIUI/HyperOS) also allow Termux \"Display pop-up windows while running in the background\" under Other permissions.\n\nAfter a seek, mpv waits a moment for the picture so both resume together.</string>
+
+    <string name="msg_termux_failed">Termux could not run the command: %1$s</string>
+    <string name="msg_sent_to_termux">Sent to Termux</string>
+    <string name="msg_hook_installed">Hook installed</string>
+
+    <!-- Player -->
+    <string name="player_waiting">Waiting for mpv…</string>
+    <string name="player_no_connection">mpv did not connect</string>
+    <string name="player_no_connection_detail">Check that socat is installed and nothing else uses port %1$d.</string>
+    <string name="player_unsupported">Mux-mpv can\'t show this source</string>
+    <string name="player_error">Can\'t open the video</string>
+    <string name="player_error_permission">Termux refused access to the file. Grant \"Run commands in Termux\" and set allow-external-apps = true.</string>
+    <string name="player_detached">mpv paused. Resume it in Termux to bring the video back.</string>
+    <string name="action_close">Close</string>
+    <string name="cd_back">Close player</string>
+    <string name="cd_play_pause">Play or pause</string>
+    <string name="cd_next">Next in playlist</string>
+    <string name="cd_previous">Previous in playlist</string>
+    <string name="cd_rewind">Back 10 seconds</string>
+    <string name="cd_forward">Forward 10 seconds</string>
+    <string name="cd_quit">Quit mpv</string>
+    <string name="cd_pip">Picture-in-picture</string>
+    <string name="mpv_termux">mpv · Termux</string>
+    <string name="mpv_playlist">mpv · %1$d / %2$d</string>
+    <string name="speed_value">%1$s×</string>
+</resources>

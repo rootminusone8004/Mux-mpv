@@ -1,0 +1,12 @@
+Mux-mpv gives Termux's mpv package a picture. Run mpv on a video in Termux and Mux-mpv opens with the video; mpv keeps playing the sound and stays in charge of the clock, pause, speed and playlist. Audio files stay in the terminal: the app only appears when mpv plays something with a video track.
+
+<ul>
+<li>Starts by itself from an mpv script in Termux; no file pickers.</li>
+<li>Picture follows mpv: pause, seeks, speed and playlist changes made in the terminal show up at once.</li>
+<li>Controls in the app are mpv commands: play/pause, seek, ±10 s, previous/next, speed, quit mpv.</li>
+<li>Picture-in-picture, subtitles from mpv, video delay setting.</li>
+<li>Local files through Termux, network streams and yt-dlp sources.</li>
+<li>Setup screen installs the mpv hook and checks Termux for you.</li>
+</ul>
+
+Needs Termux with the mpv and socat packages, "Run commands in Termux environment" granted, and allow-external-apps enabled in Termux.

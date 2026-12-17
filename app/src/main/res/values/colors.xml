@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand orange, shared with Chessy -->
+    <color name="primaryOrange">#E64A19</color>
+    <color name="primaryOrangeDark">#D84315</color>
+    <color name="primaryOrangeLight">#FF7043</color>
+    <color name="orangeAccent">#FF5722</color>
+
+    <!-- Surfaces & backgrounds -->
+    <color name="customDarkBackground">#2C2C2C</color>
+    <color name="customCard">#363636</color>
+    <color name="customSurfaceElevated">#424242</color>
+    <color name="customSurfaceDarker">#1E1E1E</color>
+
+    <!-- Text & hints -->
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+    <color name="textPrimary">#FFFFFF</color>
+    <color name="textSecondary">#BDBDBD</color>
+
+    <!-- Player overlay -->
+    <color name="scrim">#99000000</color>
+    <color name="scrimStrong">#CC000000</color>
+    <color name="controlBackground">#661E1E1E</color>
+    <color name="seekTrack">#55FFFFFF</color>
+
+    <!-- Status -->
+    <color name="status_green">#4CAF50</color>
+    <color name="status_amber">#FFC107</color>
+    <color name="status_red">#F44336</color>
+    <color name="status_unknown">#8D8D8D</color>
+
+    <color name="ic_launcher_background">#E44919</color>
+</resources>

@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Run the setup commands in Termux, and read videos through Termux's file provider -->
+    <uses-permission android:name="com.termux.permission.RUN_COMMAND" />
+    <!-- Loopback socket that socat links to mpv's IPC -->
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <!-- Package visibility for Termux on Android 11+ -->
+    <queries>
+        <package android:name="com.termux" />
+    </queries>
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.MuxMpv">
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!--
+            Started by the mpv hook in Termux (`am start -n .../.PlayerActivity`), so it has
+            to be exported. It only shows what a connection proving the hook's token says.
+        -->
+        <activity
+            android:name=".PlayerActivity"
+            android:configChanges="orientation|screenSize|smallestScreenSize|screenLayout|keyboard|keyboardHidden|navigation|uiMode"
+            android:excludeFromRecents="false"
+            android:exported="true"
+            android:label="@string/player_label"
+            android:launchMode="singleTask"
+            android:resizeableActivity="true"
+            android:supportsPictureInPicture="true"
+            android:taskAffinity="${applicationId}.player"
+            android:theme="@style/Theme.MuxMpv.Player" />
+    </application>
+
+</manifest>

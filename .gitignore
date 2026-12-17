@@ -1,0 +1,27 @@
+*.iml
+.gradle
+/local.properties
+/.idea
+.DS_Store
+/build
+/app/build
+/captures
+.externalNativeBuild
+.cxx
+*.apk
+output.json
+
+# Signing & Keystores
+*.jks
+*.keystore
+*keystore*.txt
+signing.properties
+keystore.properties
+
+# Fastlane generated artifacts
+fastlane/report.xml
+fastlane/Preview.html
+
+# Generated CI release artifacts
+release_body.md
+artifacts/

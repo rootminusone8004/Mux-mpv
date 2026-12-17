@@ -1,0 +1,1 @@
+Shows the video of Termux mpv: picture here, sound and control in mpv.
